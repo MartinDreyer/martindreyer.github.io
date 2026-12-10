@@ -64,11 +64,18 @@ Jeg bor i Odense med min kæreste, kan lide at læse og er semi-passioneret bask
 ## Arbejde
 
 
-### Udviklingsredaktør, DataHub
-**Jysk Fynske Medier (JFM) | okt. 2026 - nu**
+### Software- og Dataudvikler i Redaktionel AI, Research og Metode
+**JP | Politikens Hus | dec. 2026 - nu**
 
-- Står i spidsen for opbygningen af en ny central DataHub, der omsætter offentlige datasæt til brugerrettede produkter som kort, grafer og søgbare databaser til lokaljournalistikken.
-- Arbejder på tværs af JFM's redaktioner for at afdække behov og udvikle datatjenester, der kan genbruges og skaleres.
+- Udvikler interne værktøjer til research, datajournalistik og arbejder med at integrere AI på en sikker måde i journalisternes arbejdsdag.
+
+---
+
+### Udviklingsredaktør, DataHub
+**Jysk Fynske Medier (JFM) | okt. 2026 - nov. 2026**
+
+- Tog første skridt mod opbygningen af en central DataHub og udviklede en prototype for et app, der visualiserer udviklingen på boligmarkedet – både som værktøj for journalister og læsere.
+- Scopede projektets langsigtede mål for at omsætte offentlige datasæt til brugerrettede produkter som kort, grafer og søgbare databaser til lokaljournalistikken.
 
 ---
 
