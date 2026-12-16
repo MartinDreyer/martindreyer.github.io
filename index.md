@@ -85,7 +85,7 @@ Jeg bor i Odense med min kæreste, kan lide at læse og er semi-passioneret bask
 - Medstifter og medejer af analysebureau med speciale i datajournalistik og dataanalyse
 - Primær udvikler på en række datajournalistiske projekter for [Gravercentret – Danmarks Center for Undersøgende Journalistik](https://gravercentret.dk/)
 - Udviklede interaktive datavisualiseringsplatforme, herunder kortlægning af dansk ejendomsbesiddelse, oversvømmelsesrisiko og skoledata
-- Byggede datapipeline til scraping af referater fra kommunalbestyrelsesmøder i samtlige danske kommune.
+- Byggede datapipeline til scraping af referater fra kommunalbestyrelsesmøder i samtlige danske kommuner.
 
 ---
 
