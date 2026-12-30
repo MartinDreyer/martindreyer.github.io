@@ -10,6 +10,7 @@ Live: [martindreyer.dk](https://martindreyer.dk)
 - `assets/` – billeder og ikoner
 - `CNAME` – custom domain til GitHub Pages
 - `favicon.ico`
+- `pnb-app/` – viderestiller de gamle adresser på MesterMalers privatlivs- og supportsider
 
 ## Udgivelse
 
